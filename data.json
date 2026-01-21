@@ -1,6 +1,7 @@
 {
   "base": "ARS",
   "monedas": [
+    { "codigo": "ARS", "nombre": "Peso Argentino", "valor": 1 },
     { "codigo": "USD", "nombre": "Dólar", "valor": 1430 },
     { "codigo": "EUR", "nombre": "Euro", "valor": 1663 },
     { "codigo": "JPY", "nombre": "Yen", "valor": 9 },

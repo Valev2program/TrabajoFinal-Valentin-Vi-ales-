@@ -27,3 +27,11 @@ ul#historial.list-group {
 ul#historial.list-group li {
   font-size: 0.9rem;
 }
+
+button#btnlimpiar {
+  border-radius: 12px;
+}
+
+#loader {
+  transition: opacity 0.3s ease;
+}
