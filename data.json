@@ -1,0 +1,10 @@
+{
+  "base": "ARS",
+  "monedas": [
+    { "codigo": "USD", "nombre": "Dólar", "valor": 1430 },
+    { "codigo": "EUR", "nombre": "Euro", "valor": 1663 },
+    { "codigo": "JPY", "nombre": "Yen", "valor": 9 },
+    { "codigo": "BRL", "nombre": "Real", "valor": 266 },
+    { "codigo": "UYU", "nombre": "Peso Uruguayo", "valor": 37 }
+  ]
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body class="bg-gradient">
+
+    <div class="container vh-100 d-flex justify-content-center align-items-center">
+        <div class="card shadow p-4 app-card">
+            <h2 class="text-center mb-4">💱 Conversor de Monedas</h2>
+
+            <div class="mb-3">
+                <label for="monto" class="form-label">Cantidad</label>
+                <input type="number" id="monto" class="form-control" value="100" min="1">
+            </div>
+
+            <div class="mb-3">
+                <label for="origen" class="form-label">Moneda origen</label>
+                <select id="origen" class="form-select">
+                    <option value="ARS">Peso Argentino (ARS)</option>
+                    <option value="USD">Dólar Estadounidense (USD)</option>
+                    <option value="BRL">Real Brasileño (BRL)</option>
+                    <option value="JPY">Yen Japonés (JPY)</option>
+                    <option value="UYU">Peso Uruguayo (UYU)</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="destino" class="form-label">Moneda destino</label>
+                <select id="destino" class="form-select">
+                    <option value="USD">Dólar Estadounidense (USD)</option>
+                    <option value="ARS">Peso Argentino (ARS)</option>
+                    <option value="BRL">Real Brasileño (BRL)</option>
+                    <option value="JPY">Yen Japonés (JPY)</option>
+                    <option value="UYU">Peso Uruguayo (UYU)</option>
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <label for="operacion" class="form-label">Tipo de operación</label>
+                <select id="operacion" class="form-select">
+                    <option value="compra">Compra</option>
+                    <option value="venta">Venta</option>
+                </select>
+            </div>
+
+            <button id="btnConvertir" class="btn btn-primary w-100">Convertir</button>
+
+            <div id="resultado" class="alert alert-secondary mt-4 text-center d-none"></div>
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <h5 class="text-center">Historial</h5>
+        <ul id="historial" class="list-group mt-2"></ul>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

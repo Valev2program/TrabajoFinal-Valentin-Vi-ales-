@@ -1,0 +1,29 @@
+html body.bg-gradient {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: system-ui, sans-serif;
+}
+
+.card.app-card {
+  max-width: 480px;
+  width: 100%;
+  border-radius: 18px;
+  background: white;
+}
+
+.card.app-card h2 {
+  font-weight: 700;
+}
+
+#resultado.alert {
+  font-size: 1.1rem;
+  border-radius: 12px;
+}
+
+ul#historial.list-group {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+ul#historial.list-group li {
+  font-size: 0.9rem;
+}
